@@ -34,3 +34,24 @@ The app checks this file when it opens. Each entry in `screens` is one What's Ne
 
 - Check the commas and quote marks. One missing comma breaks the whole file. If the file can't be read, the app quietly falls back to the copy built into the app, so nothing breaks for patrons, but your change won't show. Pasting the file into jsonlint.com is a quick check.
 - See `examples/campaign-example.json` for a dated campaign screen.
+
+## Home hero cards: `home-hero.json`
+
+The big cards at the top of Home. The app reads this file each time Home loads, and remembers the last copy it got.
+
+- `"enabled": false` hides the whole row.
+- `onDevice` turns each card the app makes from someone's shelf on or off: `holdsReady`, `overdue`, `dueSoon`, `holdsOnTheWay`, `nextHold`.
+- `cards` holds campaign cards. Delete a card, set `"enabled": false` on it, or give it an `endDate` to take it down.
+
+| Field | Required | What it does |
+|---|---|---|
+| `id` | yes | A unique name. Never reuse one. A new id shows again to people who closed the old card. |
+| `eyebrow`, `title`, `text` | title only | The small label, the headline and the short line under it. |
+| `buttonTitle` | no | The wide button at the bottom. |
+| `imageURL` or `symbol` | no | A picture, or an SF Symbol, on the right. |
+| `palette` or `colors` | no | `teal`, `green`, `gold`, `red`, `blue`, `purple`, `night`, `berry`, or up to four dark hex colors. The text is white. |
+| `link`, `search`, `tab`, `bibId` | no | What a tap does: open a web page, run a search, switch tabs (`shelf`, `events`, `branches`, `search`) or open a title. |
+| `startDate`, `endDate`, `minAppVersion`, `maxAppVersion`, `homeBranchCodes` | no | Same as What's New. |
+| `signedIn` | no | `true` for signed-in patrons only, `false` for everyone else only. |
+| `dismissible` | no | `false` hides the X. |
+| `priority`, `pinFirst` | no | Higher shows first among campaigns. `pinFirst` puts it ahead of the shelf cards. |

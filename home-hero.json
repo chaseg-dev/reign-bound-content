@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "onDevice": {
+    "holdsReady": true,
+    "overdue": true,
+    "dueSoon": true,
+    "holdsOnTheWay": true,
+    "nextHold": true
+  },
+  "cards": [
+    {
+      "id": "kcls-rewind-2026",
+      "eyebrow": "KCLS Rewind",
+      "title": "Read for pizza, '90s style",
+      "text": "Our '90s reading challenge for adults. See the books and the prizes.",
+      "buttonTitle": "Rewind with us",
+      "imageURL": "https://chaseg-dev.github.io/reign-bound-content/images/kcls-rewind.png",
+      "colors": ["#002B45", "#3B1D6E", "#8A0F6B", "#003A5C"],
+      "link": "https://kcls.org/kcls-rewind/",
+      "priority": 10
+    }
+  ]
+}
