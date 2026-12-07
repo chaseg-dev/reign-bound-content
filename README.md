@@ -19,7 +19,7 @@ The app checks this file when it opens. Each entry in `screens` is one What's Ne
 | `buttonTitle` | no | The main button. Defaults to "Continue". |
 | `minAppVersion` | no | Only show on this app version or newer. Use for update notes. |
 | `maxAppVersion` | no | Only show up to this app version. |
-| `startDate`, `endDate` | no | Only show between these times, written like `2026-11-01T08:00:00Z` (that is midnight Pacific). |
+| `startDate`, `endDate` | no | Only show between these times, written in UTC (the `Z`). Midnight Pacific is `T08:00:00Z` in standard time (early November to mid-March) and `T07:00:00Z` in daylight time, so midnight on January 1 is `2027-01-01T08:00:00Z` and midnight on July 1 is `2026-07-01T07:00:00Z`. |
 | `homeBranchCodes` | no | Only show to people whose home branch is in this list, like `["1490"]`. |
 | `showToNewInstalls` | no | `true` to also show update notes to people who just installed the app. |
 | `priority` | no | If several screens qualify at once, the highest number shows first. |
