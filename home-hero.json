@@ -9,15 +9,21 @@
   },
   "cards": [
     {
-      "id": "kcls-rewind-2026",
+      "id": "kcls-rewind-2027",
       "eyebrow": "KCLS Rewind",
       "title": "Read for pizza, '90s style",
-      "text": "Our '90s reading challenge for adults. See the books and the prizes.",
+      "text": "Our '90s reading challenge for adults is back, February 1 to March 31.",
       "buttonTitle": "Rewind with us",
       "imageURL": "https://chaseg-dev.github.io/reign-bound-content/images/kcls-rewind.png",
-      "colors": ["#002B45", "#3B1D6E", "#8A0F6B", "#003A5C"],
+      "colors": [
+        "#002B45",
+        "#3B1D6E",
+        "#8A0F6B",
+        "#003A5C"
+      ],
       "link": "https://kcls.org/kcls-rewind/",
-      "priority": 10
+      "priority": 10,
+      "endDate": "2027-04-01T07:00:00Z"
     }
   ]
 }
